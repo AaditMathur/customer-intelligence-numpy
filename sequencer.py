@@ -64,3 +64,10 @@ print(p1)
 print(p2)
 print(p3)
 
+#Feature relationships
+income_r=customers[:,1]
+score_r=customers[:,2]
+relation_matrix=np.corrcoef(income_r,score_r)
+print(relation_matrix)
+relation=relation_matrix[0,1]
+print(relation)
