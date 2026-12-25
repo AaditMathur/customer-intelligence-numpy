@@ -56,3 +56,11 @@ for i in range(5):
     print(features[i],":",cv[i],"%")
 highest_cv=np.argmax(cv)
 print(features[highest_cv],cv[highest_cv])
+#percentile
+p1=np.percentile(customers[:,2],25)
+p2=np.percentile(customers[:,2],50)
+p3=np.percentile(customers[:,2],75)
+print(p1)
+print(p2)
+print(p3)
+
