@@ -78,3 +78,10 @@ feature_min=np.min(customers,axis=0)
 feature_max=np.max(customers,axis=0)
 print(feature_min,feature_max)
 normalized=(customers-feature_min)/(feature_max-feature_min)
+print(normalized[:5])
+
+#Standardization(Z-Score scaling)
+deviation=np.std(customers,axis=0)
+mean=np.mean(customers,axis=0)
+standardized=(customers-mean)/deviation
+print(standardized[:5])
