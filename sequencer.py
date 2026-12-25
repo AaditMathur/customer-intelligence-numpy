@@ -85,3 +85,14 @@ deviation=np.std(customers,axis=0)
 mean=np.mean(customers,axis=0)
 standardized=(customers-mean)/deviation
 print(standardized[:5])
+
+#Ranking customers
+purchase=customers[:,3]
+value=customers[:,4]
+total=purchase*value
+print(total.shape)
+sorted_total_indices=np.argsort(total)[::-1]
+sorted_total=total[sorted_total_indices]
+for i in range(len(total)):
+    print("Rank",i+1,"customer Index:",sorted_total_indices[i],"Total Spending:",sorted_total[i],end="\n")
+    
