@@ -71,3 +71,10 @@ relation_matrix=np.corrcoef(income_r,score_r)
 print(relation_matrix)
 relation=relation_matrix[0,1]
 print(relation)
+
+#Feature normalization
+#Technique used currently is min max normalization 
+feature_min=np.min(customers,axis=0)
+feature_max=np.max(customers,axis=0)
+print(feature_min,feature_max)
+normalized=(customers-feature_min)/(feature_max-feature_min)
